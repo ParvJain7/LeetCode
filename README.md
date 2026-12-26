@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0047-permutations-ii](https://github.com/ParvJain7/LeetCode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/ParvJain7/LeetCode/tree/master/0078-subsets) |
 | [0189-rotate-array](https://github.com/ParvJain7/LeetCode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/ParvJain7/LeetCode/tree/master/0283-move-zeroes) |
 | [0494-target-sum](https://github.com/ParvJain7/LeetCode/tree/master/0494-target-sum) |
 | [0912-sort-an-array](https://github.com/ParvJain7/LeetCode/tree/master/0912-sort-an-array) |
 ## Hash Table
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0018-4sum](https://github.com/ParvJain7/LeetCode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ParvJain7/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/ParvJain7/LeetCode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/ParvJain7/LeetCode/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
 | ------- |
