@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0509-fibonacci-number](https://github.com/ParvJain7/LeetCode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/ParvJain7/LeetCode/tree/master/2235-add-two-integers) |
 | [3270-find-the-key-of-the-numbers](https://github.com/ParvJain7/LeetCode/tree/master/3270-find-the-key-of-the-numbers) |
+| [3894-traffic-signal-color](https://github.com/ParvJain7/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0013-roman-to-integer](https://github.com/ParvJain7/LeetCode/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/ParvJain7/LeetCode/tree/master/0022-generate-parentheses) |
+| [3894-traffic-signal-color](https://github.com/ParvJain7/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -145,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/ParvJain7/LeetCode/tree/master/0206-reverse-linked-list) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/ParvJain7/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
