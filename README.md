@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/ParvJain7/LeetCode/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/ParvJain7/LeetCode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ParvJain7/LeetCode/tree/master/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/ParvJain7/LeetCode/tree/master/0344-reverse-string) |
 | [3894-traffic-signal-color](https://github.com/ParvJain7/LeetCode/tree/master/3894-traffic-signal-color) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/ParvJain7/LeetCode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ParvJain7/LeetCode/tree/master/0022-generate-parentheses) |
 ## Knapsack Problem
 |  |
@@ -153,4 +155,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/ParvJain7/LeetCode/tree/master/3894-traffic-signal-color) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/ParvJain7/LeetCode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
