@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0020-valid-parentheses](https://github.com/ParvJain7/LeetCode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ParvJain7/LeetCode/tree/master/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/ParvJain7/LeetCode/tree/master/0344-reverse-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/ParvJain7/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3894-traffic-signal-color](https://github.com/ParvJain7/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0020-valid-parentheses](https://github.com/ParvJain7/LeetCode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ParvJain7/LeetCode/tree/master/0022-generate-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/ParvJain7/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -159,4 +161,9 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ParvJain7/LeetCode/tree/master/0020-valid-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/ParvJain7/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Greedy
+|  |
+| ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/ParvJain7/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 <!---LeetCode Topics End-->
